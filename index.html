@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phở Thìn Hà Nội – Phở bò truyền thống · Lẩu & món nhậu | 10 Bùi Quốc Khái, Hoàng Liệt</title>
+<meta name="description" content="Phở bò truyền thống Hà Nội – nước dùng ninh từ xương bò, bánh phở mềm, thịt bò thơm. Phở phục vụ cả sáng (6h–14h) và tối (17h–23h); buổi tối có thêm lẩu & món nhậu. Số 10 Bùi Quốc Khái, P. Hoàng Liệt, Hà Nội. ĐT 0356.469.989.">
+<meta property="og:title" content="Phở Thìn Hà Nội – Chuẩn vị phở bò Hà Nội">
+<meta property="og:description" content="Phở bò sáng & tối · Tối thêm lẩu & nhậu. Số 10 Bùi Quốc Khái, Hoàng Liệt. Gọi 0356.469.989">
+<meta property="og:image" content="https://phothinhanoi.github.io/menu-pho.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Oswald:wght@500;600&family=Lora:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@600&display=swap&subset=vietnamese" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Phở Thìn Hà Nội","servesCuisine":["Phở","Vietnamese"],"telephone":"+84356469989","priceRange":"30.000đ–150.000đ",
+"address":{"@type":"PostalAddress","streetAddress":"Số 10 Bùi Quốc Khái","addressLocality":"P. Hoàng Liệt","addressRegion":"Hà Nội","addressCountry":"VN"},
+"openingHours":["Mo-Su 06:00-14:00","Mo-Su 17:00-23:00"]}
+</script>
+<style>
+:root{--red:#8E1B14;--red-d:#6E120D;--cream:#FAF5EC;--paper:#FFFDF8;--gold:#F6C445;--ink:#2A1A16;--muted:#7A5A52;--line:#E4D3C3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Lora",Georgia,serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.oswald{font-family:"Oswald",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.script{font-family:"Dancing Script",cursive}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(250,245,236,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Playfair Display",serif;font-weight:900;color:var(--red);font-size:22px}
+.brand svg{width:40px;height:28px}
+.nav ul{display:flex;gap:26px;list-style:none;font-family:"Oswald",sans-serif;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.nav ul a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-family:"Oswald",sans-serif;letter-spacing:.06em;text-transform:uppercase;font-size:16px;transition:.2s}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-gold{background:var(--gold);color:var(--red-d)}.btn-gold:hover{filter:brightness(1.05)}
+.btn-line{border:1.5px solid rgba(255,255,255,.7);color:#fff}.btn-line:hover{background:rgba(255,255,255,.12)}
+.btn svg{width:18px;height:18px}
+
+/* hero */
+.hero{background:radial-gradient(circle at 80% 20%,#A82A20 0,var(--red) 45%,var(--red-d) 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 2px,transparent 2px 14px);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:80px;position:relative;z-index:1}
+.eyebrow{color:var(--gold);font-size:15px}
+.hero h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(48px,8vw,92px);line-height:1;margin:14px 0 4px}
+.hero .script{font-size:clamp(34px,5vw,54px);color:var(--gold);line-height:1}
+.hero p.lead{font-size:19px;max-width:520px;margin:22px 0 30px;opacity:.92}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-card{background:var(--paper);color:var(--ink);border-radius:18px;padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.25);position:relative}
+.hero-card .seal{position:absolute;top:-34px;right:24px;width:86px;height:86px;border-radius:50%;background:var(--gold);color:var(--red-d);display:grid;place-items:center;text-align:center;font-family:"Oswald",sans-serif;font-size:13px;line-height:1.15;transform:rotate(8deg);box-shadow:0 8px 18px rgba(0,0,0,.2)}
+.hero-card .seal b{font-size:22px;display:block}
+.hero-card h3{font-family:"Oswald",sans-serif;color:var(--red);letter-spacing:.06em;text-transform:uppercase;font-size:18px;margin-bottom:12px}
+.row{display:flex;align-items:baseline;gap:8px;padding:7px 0}
+.row .n{font-weight:600}
+.row .d{flex:1;border-bottom:1.5px dotted #C9B3A2;transform:translateY(-4px)}
+.row .p{font-weight:600;color:var(--red);white-space:nowrap}
+.row small{display:block;font-style:italic;color:var(--muted);font-size:14px;font-weight:400}
+.hero-card .hours{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:15px}
+.hero-card .hours b{display:block;font-family:"Oswald",sans-serif;color:var(--red);letter-spacing:.05em;font-size:16px}
+
+/* sections */
+section{padding:88px 0}
+.sec-title{text-align:center;margin-bottom:44px}
+.sec-title .oswald{color:var(--red);font-size:15px}
+.sec-title h2{font-family:"Playfair Display",serif;font-size:clamp(32px,4.5vw,46px);color:var(--ink);line-height:1.15;margin-top:6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:14px;color:var(--red)}
+.orn::before,.orn::after{content:"";width:60px;height:2px;background:var(--red)}
+
+/* features */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feat div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:30px 26px;text-align:center}
+.feat .ic{width:62px;height:62px;border-radius:50%;background:#F7E6D4;color:var(--red);display:grid;place-items:center;margin:0 auto 16px}
+.feat .ic svg{width:30px;height:30px}
+.feat h3{font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--red);font-size:19px;margin-bottom:8px}
+.feat p{color:var(--muted);font-size:16px}
+
+/* timeline */
+.day{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.day-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.slot{border-radius:20px;padding:38px;position:relative;overflow:hidden}
+.slot.am{background:linear-gradient(135deg,#FFF3D6,#FBE3B3)}
+.slot.pm{background:linear-gradient(135deg,#3A120E,#6E120D);color:#fff}
+.slot .time{font-family:"Oswald",sans-serif;font-size:44px;line-height:1;color:var(--red)}
+.slot.pm .time{color:var(--gold)}
+.slot h3{font-family:"Playfair Display",serif;font-size:28px;margin:10px 0 8px}
+.slot p{opacity:.85;margin-bottom:20px}
+.slot .tags{display:flex;flex-wrap:wrap;gap:8px}
+.slot .tags span{font-size:14px;padding:5px 12px;border-radius:999px;background:rgba(142,27,20,.1);color:var(--red-d)}
+.slot.pm .tags span{background:rgba(246,196,69,.16);color:var(--gold)}
+
+/* menu */
+.tabs{display:flex;justify-content:center;gap:8px;margin-bottom:34px;flex-wrap:wrap}
+.tabs button{font-family:"Oswald",sans-serif;letter-spacing:.06em;text-transform:uppercase;font-size:16px;padding:10px 22px;border-radius:999px;border:1.5px solid var(--red);background:transparent;color:var(--red);cursor:pointer}
+.tabs button.on{background:var(--red);color:#fff}
+.menu{display:none;grid-template-columns:repeat(3,1fr);gap:22px}
+.menu.on{display:grid}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px 24px;outline:1px solid var(--line);outline-offset:-8px}
+.card h3{font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--red);font-size:19px;text-align:center;margin-bottom:12px}
+.card h3.band{background:var(--red);color:#fff;border-radius:6px;padding:6px 0}
+.card .row{font-size:16px;padding:6px 0}
+.card .sub{font-family:"Oswald",sans-serif;font-size:12px;color:var(--muted);text-align:right;letter-spacing:.08em}
+.row.two .p{min-width:78px;text-align:right}
+.menu-note{text-align:center;margin-top:28px;color:var(--muted);font-style:italic}
+.menu-dl{display:flex;justify-content:center;gap:12px;margin-top:18px;flex-wrap:wrap}
+.menu-dl a{border-bottom:1.5px solid var(--red);color:var(--red);font-family:"Oswald",sans-serif;letter-spacing:.05em;text-transform:uppercase;font-size:15px}
+
+/* visit */
+.visit{background:var(--red);color:#fff}
+.visit .sec-title h2,.visit .sec-title .oswald{color:#fff}
+.visit .sec-title .oswald{color:var(--gold)}
+.visit .orn{color:var(--gold)}.visit .orn::before,.visit .orn::after{background:var(--gold)}
+.visit-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:stretch}
+.info{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:32px}
+.info .it{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.info .it:last-of-type{border-bottom:0}
+.info .it svg{width:26px;height:26px;flex:none;color:var(--gold);margin-top:3px}
+.info .it b{font-family:"Oswald",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);font-size:14px;display:block}
+.info .big{font-size:24px;font-weight:600}
+.info .cta{margin-top:20px}
+.map{border-radius:18px;overflow:hidden;min-height:360px;border:4px solid rgba(255,255,255,.15)}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+
+footer{background:#2A0E0B;color:#D9C2B8;text-align:center;padding:34px 20px;font-size:15px}
+footer .brand{justify-content:center;color:#fff;margin-bottom:8px}
+footer .script{color:var(--gold);font-size:26px}
+
+/* floating call on mobile */
+.fab{display:none;position:fixed;left:16px;right:16px;bottom:14px;z-index:60;gap:10px}
+.fab a{flex:1;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+
+html,body{overflow-x:hidden}
+.hero .wrap>*,.day-grid>*,.visit-grid>*,.menu>*{min-width:0}
+@media (max-width:900px){
+  .hero .wrap{display:block}
+  .row .n{min-width:0}
+  .nav ul{display:none}
+  .hero .wrap,.day-grid,.visit-grid{grid-template-columns:1fr}
+  .hero .wrap{padding-top:48px}
+  .hero-card{margin-top:28px}
+  .feat,.menu.on{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .fab{display:flex}
+  body{padding-bottom:76px}
+  .nav .btn{display:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="bowl" viewBox="0 0 190 130">
+    <g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M52 46c-10-10 10-16 0-28M79 42c-10-10 10-18 0-32M106 46c-10-10 10-16 0-28" stroke-width="7"/><path d="M110 66 L178 4M118 67 L186 13" stroke-width="7"/></g>
+    <path d="M14 62h152c0 34-32 52-76 52S14 96 14 62z" fill="currentColor"/><path d="M62 118h56" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+  <symbol id="fire" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 2s5 5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 1-3.5S9 11 11 11c0-4 1-9 1-9zM12 22a3 3 0 0 0 3-3c0-2-3-4-3-4s-3 2-3 4a3 3 0 0 0 3 3z"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.1-6"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand"><svg><use href="#bowl"/></svg>Phở Thìn</a>
+    <ul>
+      <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="#thuc-don">Thực đơn</a></li>
+      <li><a href="#lien-he">Địa chỉ</a></li>
+    </ul>
+    <a class="btn btn-red" href="tel:0356469989"><svg><use href="#phone"/></svg>0356.469.989</a>
+  </div>
+</header>
+
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow oswald">Phở bò truyền thống · Lẩu & món nhậu</div>
+      <h1>Phở Thìn</h1>
+      <div class="script">Hà Nội</div>
+      <p class="lead">Nước dùng ninh từ xương bò, bánh phở mềm, thịt bò thơm. Bát phở chuẩn vị Hà Nội ngay tại Hoàng Liệt. Phở phục vụ cả sáng lẫn tối, buổi tối có thêm lẩu bò và món nhậu cho bạn bè tụ tập.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="tel:0356469989"><svg><use href="#phone"/></svg>Gọi đặt bàn</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=10+B%C3%B9i+Qu%E1%BB%91c+Kh%C3%A1i+Ho%C3%A0ng+Li%E1%BB%87t+H%C3%A0+N%E1%BB%99i" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Chỉ đường</a>
+        <a class="btn btn-line" href="#thuc-don">Xem thực đơn</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="seal"><span>Trà đá<b>FREE</b>tự phục vụ</span></div>
+      <h3>★ Món được gọi nhiều</h3>
+      <div class="row"><span class="n">Phở Thìn Đặc Biệt<small>Bắp · nạm · gầu · sốt vang</small></span><span class="d"></span><span class="p">100.000đ</span></div>
+      <div class="row"><span class="n">Phở Đặc Biệt<small>Bắp · nạm · gầu · tái lăn</small></span><span class="d"></span><span class="p">80.000đ</span></div>
+      <div class="row"><span class="n">Phở Tái Lăn</span><span class="d"></span><span class="p">50.000đ</span></div>
+      <div class="row"><span class="n">Phở Sốt Vang</span><span class="d"></span><span class="p">50.000đ</span></div>
+      <div class="row"><span class="n">Lẩu Đuôi Bò <small>Nồi nhỏ / to</small></span><span class="d"></span><span class="p">499k / 799k</span></div>
+      <div class="hours">
+        <div><b>Sáng · Phở</b>6:00 – 14:00</div>
+        <div><b>Tối · Phở + Lẩu & nhậu</b>17:00 – 23:00</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gioi-thieu">
+  <div class="wrap">
+    <div class="sec-title">
+      <div class="oswald">Chuẩn vị phở bò Hà Nội</div>
+      <h2>Vì sao khách quay lại?</h2>
+      <div class="orn">✦</div>
+    </div>
+    <div class="feat">
+      <div><div class="ic"><svg><use href="#fire"/></svg></div><h3>Nước dùng ninh xương</h3><p>Xương bò ninh nhiều giờ, nước trong, ngọt thanh, thơm quế hồi kiểu Hà Nội.</p></div>
+      <div><div class="ic"><svg><use href="#bowl"/></svg></div><h3>Thịt bò tươi mỗi ngày</h3><p>Tái lăn, bắp, nạm, gầu, sốt vang. Phần thịt đầy đặn, thái tại quán.</p></div>
+      <div><div class="ic"><svg><use href="#leaf"/></svg></div><h3>Giá bình dân</h3><p>Phở từ 40.000đ, phở trẻ em 30.000đ. Trà đá miễn phí, quẩy giòn 5.000đ/3 cái.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="day">
+  <div class="wrap">
+    <div class="sec-title">
+      <div class="oswald">Một quán · hai trải nghiệm</div>
+      <h2>Phở cả ngày, tối thêm lẩu</h2>
+      <div class="orn">✦</div>
+    </div>
+    <div class="day-grid">
+      <div class="slot am">
+        <div class="time">6h – 14h</div>
+        <h3>Phở bò buổi sáng</h3>
+        <p>Bát phở nóng cho bữa sáng, bữa trưa. Phục vụ nhanh, có cơm rang cho người không ăn phở.</p>
+        <div class="tags"><span>Phở tái lăn</span><span>Phở sốt vang</span><span>Phở trộn</span><span>Cơm rang dưa bò</span><span>Quẩy</span></div>
+      </div>
+      <div class="slot pm">
+        <div class="time">17h – 23h</div>
+        <h3>Phở tối + Lẩu & nhậu</h3>
+        <p>Vẫn có phở cho bữa tối, thêm lẩu đuôi bò, lẩu khế, lẩu gà cùng đồ nhắm. Phù hợp tụ tập bạn bè, liên hoan công ty.</p>
+        <div class="tags"><span>Phở bò</span><span>Lẩu đuôi bò</span><span>Nộm gân bò</span><span>Mực khoai môn</span><span>Bò xào măng trúc</span><span>Bia Tiger</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="thuc-don">
+  <div class="wrap">
+    <div class="sec-title">
+      <div class="oswald">Thực đơn</div>
+      <h2>Bảng giá tại quán</h2>
+      <div class="orn">✦</div>
+    </div>
+    <div class="tabs">
+      <button class="on" data-t="m-pho">Phở & cơm (sáng + tối)</button>
+      <button data-t="m-lau">Lẩu & nhậu (chỉ buổi tối)</button>
+    </div>
+
+    <div class="menu on" id="m-pho">
+      <div class="card"><h3 class="band">Phở bò truyền thống</h3><div data-items="Tái|40.000đ;Chín|40.000đ;Nạm|40.000đ;Tái Chín|45.000đ;Tái Nạm|45.000đ;Gầu|50.000đ;Nạm Gầu|50.000đ;Tái Gầu|50.000đ;Tái Lăn|50.000đ;Phở Trẻ Em|30.000đ"></div></div>
+      <div class="card">
+        <h3>Phở bắp</h3><div data-items="Bắp|55.000đ;Bắp Nạm|55.000đ;Bắp Gầu|55.000đ;Bắp Lăn|60.000đ"></div>
+        <h3 style="margin-top:18px">Phở sốt vang</h3><div data-items="Sốt Vang|50.000đ;Tái Sốt Vang|55.000đ;Nạm Sốt Vang|55.000đ;Gầu Sốt Vang|55.000đ"></div>
+        <h3 style="margin-top:18px">Phở trộn</h3><div data-items="Trộn Bò|50.000đ"></div>
+      </div>
+      <div class="card">
+        <h3 class="band">★ Đặc biệt ★</h3><div data-items="Phở Thìn Đặc Biệt~Bắp · nạm · gầu · sốt vang|100.000đ;Phở Đặc Biệt~Bắp · nạm · gầu · tái lăn|80.000đ"></div>
+        <h3 style="margin-top:18px">Món riêng</h3><div data-items="Bát Thịt Trần~Tái · bắp · nạm · gầu|150.000đ;Bắp Trần|150.000đ;Tái Trần|150.000đ;Sốt Vang|150.000đ"></div>
+      </div>
+      <div class="card"><h3>Cơm rang</h3><div data-items="Dưa Bò|45.000đ;Thập Cẩm|40.000đ;Trứng|40.000đ"></div></div>
+      <div class="card"><h3>Món thêm</h3><div data-items="Trứng Trần|10.000đ/quả;Quẩy|5.000đ/3 cái;Trà Đá|Miễn phí"></div></div>
+      <div class="card"><h3>Đồ uống</h3><div data-items="Redbull|20.000đ;Bia 333 (lon)|20.000đ;Bia Tiger (chai)|23.000đ"></div></div>
+    </div>
+
+    <div class="menu" id="m-lau">
+      <div class="card">
+        <h3 class="band">Nồi lẩu</h3><div class="sub">NHỎ &nbsp;·&nbsp; TO</div>
+        <div data-items="Đuôi Bò|499k|799k;Khế|299k|499k;Gà~Đặt trước|299k|499k" class="two"></div>
+        <h3 style="margin-top:18px">Gọi thêm cho lẩu</h3><div class="sub">ĐĨA NHỎ &nbsp;·&nbsp; ĐĨA TO</div>
+        <div data-items="Gầu Bò|150k|250k;Bắp Bò|150k|250k;Đuôi Bò|150k|250k;Sách Bò|130k|230k;Tái Bò|120k|220k;Sụn Lợn|100k|200k;Gân Bò|100k|200k;Lòng Bò|100k|200k;Lòng Lợn|100k|200k;Rau Các Loại|20k|–" class="two"></div>
+      </div>
+      <div class="card">
+        <h3>Món bò</h3><div data-items="Bò Xào Măng Trúc|150.000đ;Nộm Gân Bò~rau tiến vua|150.000đ;Nộm Bò Kéo Pháo|130.000đ;Sách Bò Xào|120.000đ"></div>
+        <h3 style="margin-top:18px">Cơm rang · Mỳ xào</h3><div class="sub">VỪA &nbsp;·&nbsp; LỚN</div>
+        <div data-items="Dưa Bò|60k|100k;Thập Cẩm|60k|100k;Mỳ Xào Bò|60k|100k;Trứng|40k|–" class="two"></div>
+        <h3 style="margin-top:18px">Ăn vặt</h3><div data-items="Khoai Lang Kén|50.000đ;Ngô Chiên|40.000đ;Khoai Tây Chiên|40.000đ"></div>
+      </div>
+      <div class="card">
+        <h3 class="band">★ Món nhậu ★</h3><div data-items="Mực Khoai Môn~sốt mắm tỏi|180.000đ;Mực Khô Nướng|150.000đ;Ba Chỉ Chao Riềng|130.000đ;Cá Thửng 1 Nắng Chiên|120.000đ;Cá Trứng Chiên|120.000đ;Đậu Tẩm Hành~rắc ruốc bông|50.000đ;Đậu Lướt Ván~hoặc chiên giòn · chấm mắm tôm|40.000đ"></div>
+        <h3 style="margin-top:18px">Rau</h3><div data-items="Rau Muống Xào Tỏi|50.000đ;Cải Chíp Xào Tỏi|50.000đ;Ngồng Cải Luộc~chấm trứng|50.000đ;Rau Củ Quả Luộc / Xào~theo mùa|50.000đ;Dưa Chuột Chẻ|20.000đ"></div>
+      </div>
+      <div class="card" style="grid-column:1/-1">
+        <h3>Đồ uống</h3>
+        <div style="columns:2;column-gap:40px" data-items="Bia Tiger|23.000đ;Bia 333|20.000đ;Redbull|20.000đ;Coca-Cola / Pepsi|15.000đ;7Up|15.000đ;Mirinda|15.000đ;Aquafina|10.000đ;Rượu Quê (chai 500ml)|35.000đ"></div>
+      </div>
+    </div>
+
+    <p class="menu-note">Trà đá miễn phí, tự phục vụ. Giá có thể thay đổi theo thời điểm.</p>
+    <div class="menu-dl">
+      <a href="menu-pho.jpg" target="_blank">Xem menu phở bản in</a>
+      <a href="menu-lau-nhau.jpg" target="_blank">Xem menu lẩu & nhậu bản in</a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="lien-he">
+  <div class="wrap">
+    <div class="sec-title">
+      <div class="oswald">Ghé quán</div>
+      <h2>Hẹn bạn tại Hoàng Liệt</h2>
+      <div class="orn">✦</div>
+    </div>
+    <div class="visit-grid">
+      <div class="info">
+        <div class="it"><svg><use href="#pin"/></svg><div><b>Địa chỉ</b><span class="big">Số 10 Bùi Quốc Khái</span><br>P. Hoàng Liệt, Hà Nội</div></div>
+        <div class="it"><svg><use href="#clock"/></svg><div><b>Giờ mở cửa · hằng ngày</b>Sáng: 6:00 – 14:00 · phở<br>Tối: 17:00 – 23:00 · phở + lẩu & nhậu</div></div>
+        <div class="it"><svg><use href="#phone"/></svg><div><b>Đặt bàn · đặt lẩu gà</b><a class="big" href="tel:0356469989">0356.469.989</a></div></div>
+        <div class="cta">
+          <a class="btn btn-gold" href="tel:0356469989"><svg><use href="#phone"/></svg>Gọi ngay</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=10+B%C3%B9i+Qu%E1%BB%91c+Kh%C3%A1i+Ho%C3%A0ng+Li%E1%BB%87t+H%C3%A0+N%E1%BB%99i" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Mở Google Maps</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Bản đồ Phở Thìn Hà Nội"
+          src="https://maps.google.com/maps?q=10%20B%C3%B9i%20Qu%E1%BB%91c%20Kh%C3%A1i%2C%20Ho%C3%A0ng%20Li%E1%BB%87t%2C%20H%C3%A0%20N%E1%BB%99i&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand"><svg style="color:var(--gold)"><use href="#bowl"/></svg>Phở Thìn Hà Nội</div>
+  <div class="script">Kính chúc Quý khách ngon miệng!</div>
+  <p style="margin-top:8px">Số 10 Bùi Quốc Khái, P. Hoàng Liệt, Hà Nội · 0356.469.989</p>
+</footer>
+
+<div class="fab">
+  <a class="btn btn-red" href="tel:0356469989"><svg><use href="#phone"/></svg>Gọi đặt bàn</a>
+  <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=10+B%C3%B9i+Qu%E1%BB%91c+Kh%C3%A1i+Ho%C3%A0ng+Li%E1%BB%87t+H%C3%A0+N%E1%BB%99i" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Chỉ đường</a>
+</div>
+
+<script>
+// Dựng các dòng menu từ data-items: "Tên~ghi chú|giá" hoặc "Tên|giá nhỏ|giá to"
+document.querySelectorAll('[data-items]').forEach(box=>{
+  const two = box.classList.contains('two');
+  box.innerHTML = box.dataset.items.split(';').map(s=>{
+    const [nm,...pr] = s.split('|'); const [n,note] = nm.split('~');
+    const prices = pr.map(p=>`<span class="p">${p}</span>`).join('');
+    return `<div class="row${two?' two':''}" style="break-inside:avoid"><span class="n">${n}${note?`<small>${note}</small>`:''}</span><span class="d"></span>${prices}</div>`;
+  }).join('');
+});
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button,.menu').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); document.getElementById(b.dataset.t).classList.add('on');
+});
+</script>
+</body>
+</html>
