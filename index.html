@@ -7,7 +7,7 @@
 <meta name="description" content="Phở bò truyền thống Hà Nội – nước dùng ninh từ xương bò, bánh phở mềm, thịt bò thơm. Phở phục vụ cả sáng (6h–14h) và tối (17h–23h); buổi tối có thêm lẩu & món nhậu. Số 10 Bùi Quốc Khái, P. Hoàng Liệt, Hà Nội. ĐT 0356.469.989.">
 <meta property="og:title" content="Phở Thìn Hà Nội – Chuẩn vị phở bò Hà Nội">
 <meta property="og:description" content="Phở bò sáng & tối · Tối thêm lẩu & nhậu. Số 10 Bùi Quốc Khái, Hoàng Liệt. Gọi 0356.469.989">
-<meta property="og:image" content="https://phothinhanoi.github.io/menu-pho.jpg">
+<meta property="og:image" content="https://phothinhanoi.github.io/pho-1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Oswald:wght@500;600&family=Lora:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@600&display=swap&subset=vietnamese" rel="stylesheet">
@@ -76,6 +76,13 @@ section{padding:88px 0}
 .feat .ic svg{width:30px;height:30px}
 .feat h3{font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--red);font-size:19px;margin-bottom:8px}
 .feat p{color:var(--muted);font-size:16px}
+
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;border:1px solid var(--line);box-shadow:0 8px 20px rgba(60,20,10,.08)}
+.gal-note{text-align:center;margin-top:18px;color:var(--muted);font-style:italic}
+@media (max-width:900px){.gal{grid-template-columns:repeat(2,1fr);gap:10px}}
 
 /* timeline */
 .day{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -167,6 +174,7 @@ html,body{overflow-x:hidden}
     <a href="#top" class="brand"><svg><use href="#bowl"/></svg>Phở Thìn</a>
     <ul>
       <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="#anh">Ảnh</a></li>
       <li><a href="#thuc-don">Thực đơn</a></li>
       <li><a href="#lien-he">Địa chỉ</a></li>
     </ul>
@@ -215,6 +223,27 @@ html,body{overflow-x:hidden}
       <div><div class="ic"><svg><use href="#bowl"/></svg></div><h3>Thịt bò tươi mỗi ngày</h3><p>Tái lăn, bắp, nạm, gầu, sốt vang. Phần thịt đầy đặn, thái tại quán.</p></div>
       <div><div class="ic"><svg><use href="#leaf"/></svg></div><h3>Giá bình dân</h3><p>Phở từ 40.000đ, phở trẻ em 30.000đ. Trà đá miễn phí, quẩy giòn 5.000đ/3 cái.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="anh" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-title">
+      <div class="oswald">Ảnh thật tại quán</div>
+      <h2>Bát phở ra bàn</h2>
+      <div class="orn">✦</div>
+    </div>
+    <div class="gal">
+      <img src="pho-1.jpg" alt="Bát phở bò tại Phở Thìn Hà Nội, 10 Bùi Quốc Khái" loading="lazy" width="800" height="800">
+      <img src="pho-2.jpg" alt="Bát phở bò tại Phở Thìn Hà Nội, 10 Bùi Quốc Khái" loading="lazy" width="800" height="800">
+      <img src="pho-3.jpg" alt="Bát phở bò tại Phở Thìn Hà Nội, 10 Bùi Quốc Khái" loading="lazy" width="800" height="800">
+      <img src="pho-4.jpg" alt="Bát phở bò tại Phở Thìn Hà Nội, 10 Bùi Quốc Khái" loading="lazy" width="800" height="800">
+      <img src="pho-5.jpg" alt="Bát phở bò tại Phở Thìn Hà Nội, 10 Bùi Quốc Khái" loading="lazy" width="800" height="800">
+      <img src="pho-6.jpg" alt="Bát phở bò tại Phở Thìn Hà Nội, 10 Bùi Quốc Khái" loading="lazy" width="800" height="800">
+      <img src="pho-7.jpg" alt="Bát phở bò tại Phở Thìn Hà Nội, 10 Bùi Quốc Khái" loading="lazy" width="800" height="800">
+      <img src="pho-8.jpg" alt="Bát phở bò tại Phở Thìn Hà Nội, 10 Bùi Quốc Khái" loading="lazy" width="800" height="800">
+    </div>
+    <p class="gal-note">Ảnh chụp tại quán, Số 10 Bùi Quốc Khái.</p>
   </div>
 </section>
 
